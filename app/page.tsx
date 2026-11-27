@@ -281,6 +281,13 @@ export default function SmsBatchQueryPage() {
             <span>短信批次报告</span>
             <X className="w-3 h-3 cursor-pointer hover:text-red-500" />
           </div>
+          <Link
+            href="/details"
+            className="bg-white hover:bg-slate-50 text-slate-700 border border-slate-300 px-3.5 py-1.5 rounded text-xs font-medium flex items-center gap-1.5 shadow-sm transition-colors"
+          >
+            <FileSpreadsheet className="w-3.5 h-3.5 text-[#009688]" />
+            <span>工单号码明细</span>
+          </Link>
 
           <Link 
             href="/summary"
